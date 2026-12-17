@@ -707,14 +707,14 @@
         mobileToggle.addEventListener('click', () => {
             mobileToggle.classList.toggle('active');
             navLinksContainer.classList.toggle('active');
-            document.body.style.overflow = navLinksContainer.classList.contains('active') ? 'hidden' : 'initial';
+            document.body.style.overflow = navLinksContainer.classList.contains('active') ? 'hidden' : '';
         });
 
         navItems.forEach(item => {
             item.addEventListener('click', () => {
                 mobileToggle.classList.remove('active');
                 navLinksContainer.classList.remove('active');
-                document.body.style.overflow = 'initial';
+                document.body.style.overflow = '';
             });
         });
 
